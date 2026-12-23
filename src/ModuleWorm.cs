@@ -1,6 +1,6 @@
 // Module Worm - worm (ZA, straight axial profile, lathe-cut) and worm wheel calculator.
 // Single file, no installation, no internet connection required.
-// Proportions per DIN 3975 / ISO 1122: ha = 1·m, hf = 1.2·m (c = 0.2·m), modules: ISO 54 / DIN 780.
+// Proportions per DIN 3975 / ISO 1122: ha = 1·m, hf = 1.2·m (c = 0.2·m), modules: DIN 780 / ISO 54.
 //
 // Copyright (C) 2026 kerimkalelioglu
 // This program is free software: you can redistribute it and/or modify it under the
@@ -20,15 +20,15 @@ using System.Windows.Forms;
 [assembly: System.Reflection.AssemblyTitle("Module Worm")]
 [assembly: System.Reflection.AssemblyProduct("Module Worm")]
 [assembly: System.Reflection.AssemblyCopyright("Copyright (C) 2026 kerimkalelioglu - GPL-3.0")]
-[assembly: System.Reflection.AssemblyVersion("1.0.0.0")]
-[assembly: System.Reflection.AssemblyFileVersion("1.0.0.0")]
+[assembly: System.Reflection.AssemblyVersion("1.1.0.0")]
+[assembly: System.Reflection.AssemblyFileVersion("1.1.0.0")]
 
 namespace ModuleWorm
 {
     static class Modules
     {
-        public static readonly double[] Series1 = { 0.5, 0.6, 0.8, 1, 1.25, 1.5, 2, 2.5, 3, 4, 5, 6, 8, 10, 12, 16, 20, 25 };
-        public static readonly double[] Series2 = { 0.7, 0.9, 1.125, 1.375, 1.75, 2.25, 2.75, 3.5, 4.5, 5.5, 7, 9, 11, 14, 18, 22 };
+        public static readonly double[] Series1 = { 0.2, 0.25, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1, 1.25, 1.5, 2, 2.5, 3, 4, 5, 6, 8, 10, 12, 16, 20, 25 };
+        public static readonly double[] Series2 = { 0.22, 0.28, 0.35, 0.45, 0.55, 0.65, 0.75, 0.85, 0.95, 1.125, 1.375, 1.75, 2.25, 2.75, 3.5, 4.5, 5.5, 7, 9, 11, 14, 18, 22 };
     }
 
     class WormCalc

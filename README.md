@@ -6,7 +6,7 @@ Enter the module, number of starts, the worm's tip (blank) diameter and the numb
 ![screenshot](docs/screenshot.png)
 
 - **One small .exe.** No installation and no internet connection needed. It runs on Windows 10 and 11 out of the box, using the .NET Framework 4 that ships with Windows.
-- **ZA worm.** Straight flanks in the axial section, cut on the lathe with the tool at centre height. Proportions follow DIN 3975: ha = 1·m, hf = 1.2·m. Modules follow ISO 54.
+- **ZA worm.** Straight flanks in the axial section, cut on the lathe with the tool at centre height. Proportions follow DIN 3975: ha = 1·m, hf = 1.2·m. Modules follow DIN 780 / ISO 54 (0.2 to 25).
 - Sister programs: [Metric Thread Profile](https://github.com/kerimkalelioglu/metric-thread-profile) and [Module Gear](https://github.com/kerimkalelioglu/module-gear).
 
 ## Download
